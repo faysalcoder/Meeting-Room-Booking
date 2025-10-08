@@ -1,0 +1,118 @@
+/* src/index.css */
+
+/* full-screen dim overlay */
+.loading-overlay {
+  position: fixed;
+  inset: 0; /* top:0; left:0; right:0; bottom:0; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 10, 10, 0.45);
+  z-index: 9999;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  pointer-events: auto;
+}
+
+/* centered card */
+.loading-modal {
+  background: #0f1724; /* dark card */
+  color: #fff;
+  padding: 22px 28px;
+  border-radius: 10px;
+  min-width: 220px;
+  max-width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 8px 30px rgba(2, 6, 23, 0.6);
+}
+
+/* big spinner */
+.spinner {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 5px solid rgba(255, 255, 255, 0.12);
+  border-top-color: #ffffff;
+  animation: spin 0.9s linear infinite;
+  margin-bottom: 12px;
+}
+
+/* small spinner for buttons */
+.btn-spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.12);
+  border-top-color: #fff;
+  animation: spin 0.9s linear infinite;
+  vertical-align: middle;
+}
+
+/* text */
+.loading-text {
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.loading-subtext {
+  margin-top: 8px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+/* generic form and button styling for example */
+.booking-form {
+  display: grid;
+  gap: 10px;
+  width: 380px;
+  max-width: 95%;
+}
+
+.booking-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.booking-form input {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  margin-top: 6px;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.primary-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* spin animation */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* simple container */
+.app-container {
+  padding: 28px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+}
